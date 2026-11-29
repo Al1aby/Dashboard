@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "title": "Winnie swim \ud83c\udf0a",
-      "date": "2026-11-28",
-      "time": "10:40 AM",
-      "end": "2026-11-28T11:10:00",
-      "all_day": false,
-      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "KV Santa Claus Parade ",
-      "date": "2026-11-28",
-      "time": "6:00 PM",
-      "end": "2026-11-28T20:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "NCC annual tree lighting ",
       "date": "2026-11-29",
       "time": "5:15 PM",
@@ -71,8 +53,35 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Aaron -  check & clean furnace filter ",
+      "date": "2026-12-05",
+      "time": "9:00 AM",
+      "end": "2026-12-05T10:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Winnie swim \ud83c\udf0a",
+      "date": "2026-12-05",
+      "time": "10:40 AM",
+      "end": "2026-12-05T11:10:00",
+      "all_day": false,
+      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Santa in the square",
+      "date": "2026-12-05",
+      "time": "5:00 PM",
+      "end": "2026-12-05T19:00:00",
+      "all_day": false,
+      "location": "Hampton",
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-11-29T00:01:24.031554Z",
+  "fetched_at": "2026-11-29T07:14:44.871963Z",
   "error": null
 }
