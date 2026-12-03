@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Video chat - Jade",
-      "date": "2026-12-02",
-      "time": "7:00 PM",
-      "end": "2026-12-02T20:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Laure physio",
       "date": "2026-12-03",
       "time": "5:00 PM",
@@ -98,8 +89,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Laure in office ",
+      "date": "2026-12-09",
+      "time": "All day",
+      "end": "2026-12-10",
+      "all_day": true,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-02T18:30:13.923638Z",
+  "fetched_at": "2026-12-03T19:57:47.153363Z",
   "error": null
 }
