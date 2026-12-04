@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Laure physio",
-      "date": "2026-12-03",
-      "time": "5:00 PM",
-      "end": "2026-12-03T18:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Laure off ",
       "date": "2026-12-04",
       "time": "12:00 PM",
@@ -100,6 +91,6 @@
       "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-03T19:57:47.153363Z",
+  "fetched_at": "2026-12-04T10:04:33.768267Z",
   "error": null
 }
