@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Laure off ",
-      "date": "2026-12-04",
-      "time": "12:00 PM",
-      "end": "2026-12-04T16:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Aaron -  check & clean furnace filter ",
       "date": "2026-12-05",
       "time": "9:00 AM",
@@ -89,8 +80,26 @@
       "all_day": true,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Laure in office - AM",
+      "date": "2026-12-11",
+      "time": "All day",
+      "end": "2026-12-12",
+      "all_day": true,
+      "location": null,
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "GEMTEC Christmas party",
+      "date": "2026-12-11",
+      "time": "6:00 PM",
+      "end": "2026-12-11T22:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-05T01:35:12.449495Z",
+  "fetched_at": "2026-12-05T09:45:23.457581Z",
   "error": null
 }
