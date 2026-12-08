@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "title": "Laure in office ",
-      "date": "2026-12-07",
-      "time": "All day",
-      "end": "2026-12-08",
-      "all_day": true,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Laure dr appt",
-      "date": "2026-12-07",
-      "time": "2:30 PM",
-      "end": "2026-12-07T15:30:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Compost day ",
       "date": "2026-12-08",
       "time": "8:00 AM",
@@ -71,8 +53,62 @@
       "all_day": false,
       "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Recycling day",
+      "date": "2026-12-14",
+      "time": "8:00 AM",
+      "end": "2026-12-14T09:00:00",
+      "all_day": false,
+      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Maternal Fetal Medicine appt - 930am",
+      "date": "2026-12-14",
+      "time": "8:30 AM",
+      "end": "2026-12-14T10:00:00",
+      "all_day": false,
+      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Lab Appointment at Saint John Regional Hospital",
+      "date": "2026-12-14",
+      "time": "8:30 AM",
+      "end": "2026-12-14T09:30:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Laure dr appt 140",
+      "date": "2026-12-14",
+      "time": "1:40 PM",
+      "end": "2026-12-14T14:40:00",
+      "all_day": false,
+      "location": "Port city primary care",
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "NCC meeting",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "end": "2026-12-14T20:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Katie symperica",
+      "date": "2026-12-14",
+      "time": "8:00 PM",
+      "end": "2026-12-14T21:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-08T03:40:29.919437Z",
+  "fetched_at": "2026-12-08T14:53:13.979750Z",
   "error": null
 }
