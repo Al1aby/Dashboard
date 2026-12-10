@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Laure in office ",
-      "date": "2026-12-09",
-      "time": "All day",
-      "end": "2026-12-10",
-      "all_day": true,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Laure in office - AM",
       "date": "2026-12-11",
       "time": "All day",
@@ -116,8 +107,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Winston physio",
+      "date": "2026-12-16",
+      "time": "3:00 PM",
+      "end": "2026-12-16T16:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-10T03:38:31.681279Z",
+  "fetched_at": "2026-12-10T18:54:07.428055Z",
   "error": null
 }
