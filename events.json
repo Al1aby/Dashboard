@@ -116,8 +116,26 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Winston doctor ",
+      "date": "2026-12-17",
+      "time": "8:30 AM",
+      "end": "2026-12-17T09:30:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Doula visit",
+      "date": "2026-12-17",
+      "time": "3:00 PM",
+      "end": "2026-12-17T17:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-10T18:54:07.428055Z",
+  "fetched_at": "2026-12-11T09:29:15.240602Z",
   "error": null
 }
