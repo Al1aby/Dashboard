@@ -125,17 +125,8 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Doula visit",
-      "date": "2026-12-17",
-      "time": "3:00 PM",
-      "end": "2026-12-17T17:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-11T09:29:15.240602Z",
+  "fetched_at": "2026-12-12T02:42:20.910002Z",
   "error": null
 }
