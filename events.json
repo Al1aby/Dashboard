@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Winnie swim \ud83c\udf0a",
-      "date": "2026-12-12",
-      "time": "10:40 AM",
-      "end": "2026-12-12T11:10:00",
-      "all_day": false,
-      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Recycling day",
       "date": "2026-12-14",
       "time": "8:00 AM",
@@ -116,8 +107,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Cookie party",
+      "date": "2026-12-19",
+      "time": "2:30 PM",
+      "end": "2026-12-19T17:30:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-12T17:20:36.433899Z",
+  "fetched_at": "2026-12-13T06:56:49.715551Z",
   "error": null
 }
