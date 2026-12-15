@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "title": "Recycling day",
-      "date": "2026-12-14",
-      "time": "8:00 AM",
-      "end": "2026-12-14T09:00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Maternal Fetal Medicine appt - 930am",
-      "date": "2026-12-14",
-      "time": "8:30 AM",
-      "end": "2026-12-14T10:00:00",
-      "all_day": false,
-      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Lab Appointment at Saint John Regional Hospital",
-      "date": "2026-12-14",
-      "time": "8:30 AM",
-      "end": "2026-12-14T09:30:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Laure dr appt 140",
-      "date": "2026-12-14",
-      "time": "1:40 PM",
-      "end": "2026-12-14T14:40:00",
-      "all_day": false,
-      "location": "Port city primary care",
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "NCC meeting",
-      "date": "2026-12-14",
-      "time": "7:00 PM",
-      "end": "2026-12-14T20:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Katie symperica",
-      "date": "2026-12-14",
-      "time": "8:00 PM",
-      "end": "2026-12-14T21:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Garbage day",
       "date": "2026-12-15",
       "time": "8:00 AM",
@@ -125,8 +71,26 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Laure dr appt 9am",
+      "date": "2026-12-21",
+      "time": "9:00 AM",
+      "end": "2026-12-21T10:00:00",
+      "all_day": false,
+      "location": "Port city primary care",
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Allergy call for Winnie",
+      "date": "2026-12-21",
+      "time": "1:00 PM",
+      "end": "2026-12-21T16:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-14T10:05:41.354536Z",
+  "fetched_at": "2026-12-15T07:35:44.008370Z",
   "error": null
 }
