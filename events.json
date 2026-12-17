@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Winston physio",
-      "date": "2026-12-16",
-      "time": "3:00 PM",
-      "end": "2026-12-16T16:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Winston doctor ",
       "date": "2026-12-17",
       "time": "8:30 AM",
@@ -71,8 +62,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Scott arrive",
+      "date": "2026-12-23",
+      "time": "10:30 AM",
+      "end": "2026-12-23T10:30:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-17T02:19:44.133810Z",
+  "fetched_at": "2026-12-17T08:39:39.563664Z",
   "error": null
 }
