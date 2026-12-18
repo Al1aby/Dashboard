@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Winston doctor ",
-      "date": "2026-12-17",
-      "time": "8:30 AM",
-      "end": "2026-12-17T09:30:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Doula visit",
       "date": "2026-12-18",
       "time": "3:00 PM",
@@ -71,8 +62,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Mom & Dad arrive ",
+      "date": "2026-12-24",
+      "time": "10:30 AM",
+      "end": "2026-12-24T10:30:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-18T02:16:34.919372Z",
+  "fetched_at": "2026-12-18T08:31:49.311541Z",
   "error": null
 }
