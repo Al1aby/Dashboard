@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Compost day ",
-      "date": "2026-12-22",
-      "time": "8:00 AM",
-      "end": "2026-12-22T09:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Scott arrive",
       "date": "2026-12-23",
       "time": "10:30 AM",
@@ -44,8 +35,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Garbage day",
+      "date": "2026-12-29",
+      "time": "8:00 AM",
+      "end": "2026-12-29T09:00:00",
+      "all_day": false,
+      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-23T02:54:12.621684Z",
+  "fetched_at": "2026-12-23T09:17:19.210756Z",
   "error": null
 }
