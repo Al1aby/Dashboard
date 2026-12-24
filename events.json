@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Scott arrive",
-      "date": "2026-12-23",
-      "time": "10:30 AM",
-      "end": "2026-12-23T10:30:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Mom & Dad arrive ",
       "date": "2026-12-24",
       "time": "10:30 AM",
@@ -44,8 +35,26 @@
       "all_day": false,
       "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Maternal Fetal Medicine appt - 11am",
+      "date": "2026-12-30",
+      "time": "10:15 AM",
+      "end": "2026-12-30T12:00:00",
+      "all_day": false,
+      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Weekly checkup -  9th floor",
+      "date": "2026-12-30",
+      "time": "2:00 PM",
+      "end": "2026-12-30T15:00:00",
+      "all_day": false,
+      "location": "St. Joseph's Hospital\n130 Bayard Dr, St. John NB E2L 3L6, Canada",
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-23T21:40:46.988949Z",
+  "fetched_at": "2026-12-24T07:58:27.662001Z",
   "error": null
 }
