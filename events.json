@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Mom & Dad arrive ",
-      "date": "2026-12-24",
-      "time": "10:30 AM",
-      "end": "2026-12-24T10:30:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Recycling day",
       "date": "2026-12-28",
       "time": "8:00 AM",
@@ -55,6 +46,6 @@
       "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-25T00:47:33.178207Z",
+  "fetched_at": "2026-12-25T20:08:36.680323Z",
   "error": null
 }
