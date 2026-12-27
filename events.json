@@ -44,8 +44,17 @@
       "all_day": false,
       "location": "St. Joseph's Hospital\n130 Bayard Dr, St. John NB E2L 3L6, Canada",
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Aaron -  check & clean furnace filter ",
+      "date": "2027-01-02",
+      "time": "9:00 AM",
+      "end": "2027-01-02T10:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-27T03:06:28.433475Z",
+  "fetched_at": "2026-12-27T10:07:28.414850Z",
   "error": null
 }
