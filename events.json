@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "title": "Recycling day",
-      "date": "2026-12-28",
-      "time": "8:00 AM",
-      "end": "2026-12-28T09:00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Thomas dinner @ M&K\u2019s",
-      "date": "2026-12-28",
-      "time": "3:00 PM",
-      "end": "2026-12-28T18:00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Garbage day",
       "date": "2026-12-29",
       "time": "8:00 AM",
@@ -53,8 +35,17 @@
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Laure wart removal",
+      "date": "2027-01-04",
+      "time": "2:00 PM",
+      "end": "2027-01-04T15:00:00",
+      "all_day": false,
+      "location": "Atlantic Superstore\n115 Campbell Dr, Rothesay NB E2E 6E4, Canada",
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-29T02:00:01.992906Z",
+  "fetched_at": "2026-12-29T09:11:14.950795Z",
   "error": null
 }
