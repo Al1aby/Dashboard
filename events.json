@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "title": "Garbage day",
-      "date": "2026-12-29",
-      "time": "8:00 AM",
-      "end": "2026-12-29T09:00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Maternal Fetal Medicine appt - 11am",
       "date": "2026-12-30",
       "time": "10:15 AM",
@@ -44,8 +35,26 @@
       "all_day": false,
       "location": "Atlantic Superstore\n115 Campbell Dr, Rothesay NB E2E 6E4, Canada",
       "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Compost day ",
+      "date": "2027-01-05",
+      "time": "8:00 AM",
+      "end": "2027-01-05T09:00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron "
+    },
+    {
+      "title": "Laure dr appt 945",
+      "date": "2027-01-05",
+      "time": "9:30 AM",
+      "end": "2027-01-05T10:30:00",
+      "all_day": false,
+      "location": "Port city primary care",
+      "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-30T02:59:37.329646Z",
+  "fetched_at": "2026-12-30T10:20:54.359564Z",
   "error": null
 }
