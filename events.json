@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "title": "Maternal Fetal Medicine appt - 11am",
-      "date": "2026-12-30",
-      "time": "10:15 AM",
-      "end": "2026-12-30T12:00:00",
-      "all_day": false,
-      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
-      "calendar": "Laure and Aaron "
-    },
-    {
-      "title": "Weekly checkup -  9th floor",
-      "date": "2026-12-30",
-      "time": "2:00 PM",
-      "end": "2026-12-30T15:00:00",
-      "all_day": false,
-      "location": "St. Joseph's Hospital\n130 Bayard Dr, St. John NB E2L 3L6, Canada",
-      "calendar": "Laure and Aaron "
-    },
-    {
       "title": "Aaron -  check & clean furnace filter ",
       "date": "2027-01-02",
       "time": "9:00 AM",
@@ -55,6 +37,6 @@
       "calendar": "Laure and Aaron "
     }
   ],
-  "fetched_at": "2026-12-31T03:40:22.693089Z",
+  "fetched_at": "2026-12-31T11:32:45.827223Z",
   "error": null
 }
